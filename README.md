@@ -1,25 +1,25 @@
 <div align="center">
 
-<img src="./assets/hero.svg" width="100%" alt="SMOOKY DEV: AI Engineer, Diffusion Models, Full-Stack" />
+<img src="./assets/hero.svg" width="100%" alt="Smooky Dev: AI Engineer, Diffusion Models, Full-Stack. Noise in, art out." />
 
 <br/><br/>
 
-<img src="./assets/t-whoami.svg" width="100%" alt="01 whoami" />
-<img src="./assets/terminal.svg" width="100%" alt="terminal: whoami, stack, LoRA training" />
+<img src="./assets/t-about.svg" width="100%" alt="01 About" />
+<img src="./assets/terminal.svg" width="100%" alt="Terminal: whoami, stack, LoRA training run" />
 
 <br/><br/>
 
-<img src="./assets/t-pipeline.svg" width="100%" alt="02 How I think" />
-<img src="./assets/pipeline.svg" width="100%" alt="Diffusion pipeline: Prompt, Text Encoder, U-Net, Scheduler, VAE, Image" />
+<img src="./assets/t-process.svg" width="100%" alt="02 Process" />
+<img src="./assets/pipeline.svg" width="100%" alt="Latent diffusion pipeline: Prompt, Encoder, U-Net, Scheduler, VAE, Image" />
 
 <br/><br/>
 
 <img src="./assets/t-toolkit.svg" width="100%" alt="03 Toolkit" />
-<img src="./assets/toolkit.svg" width="100%" alt="Generative, Deep Learning, LLM and Web toolkit" />
+<img src="./assets/toolkit.svg" width="100%" alt="Generative, Deep learning, LLM and agents, Product and web" />
 
 <br/><br/>
 
-<img src="./assets/t-projects.svg" width="100%" alt="04 Selected work" />
+<img src="./assets/t-work.svg" width="100%" alt="04 Selected work" />
 <img src="./assets/projects.svg" width="100%" alt="Minsa Natural Foods, Diffusion Lab, Eye Hospital" />
 
 <br/><br/>
@@ -33,6 +33,6 @@
 
 <br/><br/>
 
-<img src="./assets/footer.svg" width="100%" alt="Let's generate something amazing" />
+<img src="./assets/footer.svg" width="100%" alt="Let's build something remarkable." />
 
 </div>
