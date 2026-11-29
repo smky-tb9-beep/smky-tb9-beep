@@ -1,0 +1,44 @@
+{
+  "_help": "Add a project = copy one block below, change the text, commit. The cards rebuild themselves. theme: light | dark | orange. art: leaf | building | grid | eye | orbit. featured: true = full-width card. url: link the card opens (leave it out for private work).",
+  "projects": [
+    {
+      "title": "Minsa Natural Foods",
+      "category": "E-commerce",
+      "tagline": "an organic store, built end to end.",
+      "description": "Catalogue, cart, checkout, order tracking, wholesale and an admin CMS. Security-hardened, SEO-tuned, shipped with Docker.",
+      "tags": ["PHP", "MySQL", "JavaScript", "Docker"],
+      "theme": "light",
+      "art": "leaf",
+      "featured": true
+    },
+    {
+      "title": "SMK Residence",
+      "category": "Luxury real estate · 3D web",
+      "tagline": "architecture you can scroll through.",
+      "description": "Immersive site for a luxury residential enclave: a real-time 3D architectural scene, masterplan explorer, residence finder and cinematic GSAP scroll storytelling.",
+      "tags": ["React", "Three.js", "GSAP", "Tailwind"],
+      "theme": "dark",
+      "art": "building",
+      "featured": true,
+      "url": "https://github.com/smky-tb9-beep/smk-residence"
+    },
+    {
+      "title": "Diffusion Lab",
+      "category": "Generative AI",
+      "tagline": "noise, guided into style.",
+      "description": "LoRA fine-tuning, ControlNet guidance and ComfyUI workflows for consistent imagery.",
+      "tags": ["SDXL", "Flux", "ComfyUI"],
+      "theme": "light",
+      "art": "grid"
+    },
+    {
+      "title": "Eye Hospital",
+      "category": "Healthcare web",
+      "tagline": "clear sight, clear interface.",
+      "description": "Clinic website: services, doctors and patient info in a fast, mobile-first layout.",
+      "tags": ["PHP", "JavaScript", "CSS"],
+      "theme": "orange",
+      "art": "eye"
+    }
+  ]
+}
