@@ -6,7 +6,12 @@
       "category": "E-commerce",
       "tagline": "an organic store, built end to end.",
       "description": "Catalogue, cart, checkout, order tracking, wholesale and an admin CMS. Security-hardened, SEO-tuned, shipped with Docker.",
-      "tags": ["PHP", "MySQL", "JavaScript", "Docker"],
+      "tags": [
+        "PHP",
+        "MySQL",
+        "JavaScript",
+        "Docker"
+      ],
       "theme": "light",
       "art": "leaf",
       "featured": true
@@ -16,7 +21,12 @@
       "category": "Luxury real estate · 3D web",
       "tagline": "architecture you can scroll through.",
       "description": "Immersive site for a luxury residential enclave: a real-time 3D architectural scene, masterplan explorer, residence finder and cinematic GSAP scroll storytelling.",
-      "tags": ["React", "Three.js", "GSAP", "Tailwind"],
+      "tags": [
+        "React",
+        "Three.js",
+        "GSAP",
+        "Tailwind"
+      ],
       "theme": "dark",
       "art": "building",
       "featured": true,
@@ -27,7 +37,11 @@
       "category": "Generative AI",
       "tagline": "noise, guided into style.",
       "description": "LoRA fine-tuning, ControlNet guidance and ComfyUI workflows for consistent imagery.",
-      "tags": ["SDXL", "Flux", "ComfyUI"],
+      "tags": [
+        "SDXL",
+        "Flux",
+        "ComfyUI"
+      ],
       "theme": "light",
       "art": "grid"
     },
@@ -36,16 +50,26 @@
       "category": "Healthcare web",
       "tagline": "clear sight, clear interface.",
       "description": "Clinic website: services, doctors and patient info in a fast, mobile-first layout.",
-      "tags": ["PHP", "JavaScript", "CSS"],
+      "tags": [
+        "PHP",
+        "JavaScript",
+        "CSS"
+      ],
       "theme": "orange",
       "art": "eye"
-    }
-        {
+    },
+    {
       "title": "ARCVANE",
       "category": "Studio brand · 3D web",
       "tagline": "engineered for attention.",
       "description": "Brand, logo and website for a digital studio: a WebGPU 3D hero, a rotating ABOUT*US prism, liquid-chrome service scenes, a device-mockup work wall and a multi-step enquiry form. Static, fast and fully accessible.",
-      "tags": ["Astro", "Three.js", "WebGPU", "GSAP", "TypeScript"],
+      "tags": [
+        "Astro",
+        "Three.js",
+        "WebGPU",
+        "GSAP",
+        "TypeScript"
+      ],
       "theme": "dark",
       "art": "orbit",
       "featured": true,
