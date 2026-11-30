@@ -27,6 +27,8 @@
 <a href="https://github.com/smky-tb9-beep/smk-residence"><img src="./assets/cards/02-smk-residence.svg" width="100%" alt="SMK Residence" /></a>
 <br/>
 <img src="./assets/cards/03-diffusion-lab.svg" width="49%" alt="Diffusion Lab" /> <img src="./assets/cards/04-eye-hospital.svg" width="49%" alt="Eye Hospital" />
+<br/>
+<a href="https://smky-tb9-beep.github.io/arcvane/"><img src="./assets/cards/05-arcvane.svg" width="100%" alt="ARCVANE" /></a>
 <!-- PROJECTS:END -->
 
 <br/><br/>
